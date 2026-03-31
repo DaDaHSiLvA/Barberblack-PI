@@ -9,7 +9,7 @@
 * Git & GitHub
 
 ### Time de Desenvolvedores
-* Daphne da Silva Pereira
+* DapHne da Silva Pereira
 
 ### Objetivo do Software
 Proporcionar uma ferramenta digital para a gestão de agendamentos de uma barbearia, integrando interface gráfica com persistência de dados em SQL.
